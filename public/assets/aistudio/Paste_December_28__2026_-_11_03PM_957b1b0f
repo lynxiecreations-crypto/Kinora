@@ -1,0 +1,623 @@
+KINORA --- Product Design & Interactive 3D Website Build Brief
+Document purpose: A complete product, visual-design, interaction,
+and implementation specification for an interactive, responsive KINORA
+website that can be built in Android Studio or another code editor.
+
+Working brand: KINORA
+Tagline: Make room for good.
+Campaign line: A kinder internet. A brighter you.
+Product category: Anonymous kindness and emotional-support
+community
+Experience goal: A premium, colourful, emotionally safe product
+showcase with a memorable 3D hero and genuinely interactive product-demo
+screens.
+1. Product vision
+KINORA is a social platform designed to interrupt negative content loops
+and make supportive, constructive interactions easier to discover.
+
+When someone feels sad, angry, lonely, stressed, confused, or simply
+does not know what they are feeling, KINORA gives them optional ways
+to: - Find uplifting, thoughtful, and relevant content. - Talk
+anonymously with people who are willing to listen. - Share encouragement
+and positive experiences. - Complete small acts of kindness called
+Good Deeds. - Earn Good Points for eligible, genuine
+contributions. - Redeem points for partner vouchers and coupons. - Grow
+a visual Kindness Garden that represents their contributions.
+
+KINORA must not pretend that positivity cures mental-health conditions
+or that every difficult emotion needs to be replaced. The product should
+validate feelings, provide choice, encourage healthy connection, and
+direct people to appropriate support when needed.
+Product principles
+1. Support, don't exploit: Do not use distress as an engagement
+   signal.
+2. Choice before inference: Mood check-ins are voluntary. Do not
+   secretly infer or diagnose emotions from browsing, camera,
+   microphone, or private messages.
+3. Listen before advising: Supportive conversation should not force
+   motivational advice.
+4. Anonymous, not unaccountable: Protect identity while retaining
+   reporting, moderation, rate limits, and safety processes.
+5. Kindness without coercion: No user should feel obligated to give
+   a positive rating or continue a conversation.
+6. Rewards for integrity: Points must not encourage fake comfort,
+   review manipulation, harassment, or pressure on vulnerable users.
+2. Brand identity
+Name
+KINORA is the current working name. It suggests kindness,
+connection, and a positive atmosphere. Before public launch, conduct
+trademark, company-name, domain, and app-store availability checks in
+relevant markets.
+Brand voice
+- Calm, direct, optimistic, inclusive, and human.
+- Never preachy, childish, guilt-inducing, or overly clinical.
+- Use short, reassuring sentences.
+- Avoid claims such as "we will fix your sadness" or "guaranteed
+  happiness".
+Brand phrases
+- "Make room for good."
+- "A kinder internet. A brighter you."
+- "You don't have to explain everything to be heard."
+- "Small acts. Big impact."
+- "Kindness grows here."
+Logo direction
+Create a custom four-petal mark: - Four soft, rounded leaf/petal forms
+arranged around a small central opening. - The petals represent
+kindness, emotional growth, connection, and hope. - Use a distinctive
+silhouette that remains recognisable at 24px. - Primary lockup: symbol
+plus KINORA wordmark. - Small app icon: symbol only, on warm ivory or
+forest-ink background. - Do not use a generic heart as the entire logo.
+Colour system
+Use the palette consistently. The overall interface should feel
+colourful and lively, but keep large backgrounds quiet so the product
+remains readable.
+
+  Token             Hex         Usage
+  Forest Ink        #263F39   Primary text, navigation, dark surfaces
+Botanical Green   #8CC9A7   Primary brand colour, positive actions
+Marigold          #FAC65E   Highlights, reward moments, small accents
+Coral             #F28F83   Warmth, emotional emphasis, selected states
+Lilac             #B9A9E8   Secondary accents, creative content
+Sky Blue          #9BCBE8   Calm states, supportive content
+Ivory             #FAF7EF   Main background
+White             #FFFFFF   Cards and elevated surfaces
+Muted Text        #66766F   Secondary copy
+Border            #E7E6DC   Dividers and card outlines
+Error             #B84C4C   Safety and validation errors
+Success           #397A5B   Confirmed positive states
+
+Colour rules - Ivory is the default page background. - Forest Ink is
+the default text colour. - Use green for primary actions, not every
+decorative element. - Use marigold and coral sparingly to create visual
+rhythm. - Never communicate status by colour alone; pair it with text or
+an icon. - Check contrast for all text and controls. Use dark text on
+pastel surfaces.
+Typography
+Recommended pairing: - Display / expressive headings: Fraunces or DM
+Serif Display. - Interface / body / controls: Plus Jakarta Sans or
+Inter. - Use a clear type scale: 12, 14, 16, 20, 24, 32, 44, 56, 72px. -
+Use generous line height and avoid long all-caps headings. - Load fonts
+locally or through a reliable font provider with fallbacks.
+Shape language
+- Cards: 20--28px radius.
+- Buttons: pill or 14--18px radius.
+- Inputs: 14--18px radius.
+- Soft, restrained shadows; no heavy neumorphism.
+- Use subtle grain or gradient only in hero and selected feature
+  surfaces.
+- Decorative motifs: petals, leaves, tiny stars, soft orbit lines,
+  floating seed shapes.
+3. Website experience and information architecture
+Build a responsive product showcase website with these routes:
+1. / --- Landing page and interactive product overview.
+2. /experience --- Full interactive product demo.
+3. /community --- Anonymous community demo.
+4. /good-deeds --- Good Deeds and points demo.
+5. /garden --- Interactive Kindness Garden.
+6. /about --- Product philosophy, safety, and principles.
+The navigation should remain simple: - Logo - Product - How it works -
+Good Deeds - Kindness Garden - Sign in (demo-only) - Explore KINORA
+primary CTA
+
+For the showcase, use local mock data and demo interactions. Clearly
+label simulated features. Do not imply that real people, live chat, real
+vouchers, or real moderation are connected unless a backend has actually
+been implemented.
+4. Landing page: full visual composition
+4.1 Navigation
+- Ivory or translucent surface.
+- Logo on the left.
+- Center navigation links on desktop.
+- Primary CTA on the right.
+- Mobile: logo plus menu button; open a keyboard-accessible drawer.
+- Sticky navigation after the hero begins scrolling.
+- Add a subtle active-link indicator.
+4.2 Hero section
+Headline: "A kinder internet. A brighter you."
+
+Supporting text: "Feel better. Connect with people. Do good. Let
+kindness lead the way."
+
+Primary CTA: "Explore KINORA"
+Secondary CTA: "See how it works"
+
+Hero art: - A 3D floating landscape with rolling hills, oversized soft
+flowers, a glowing sunrise, small floating petals, and a friendly
+abstract four-petal mascot. - A few floating glass-like UI cards around
+the scene, each showing a product benefit. - Use botanical green, coral,
+marigold, lilac, and sky blue against ivory. - Keep the main headline
+unobstructed and readable. - Add a gentle depth/parallax response to
+pointer movement, with reduced motion fallback. - Avoid excessive
+spinning or constant movement.
+
+Hero motion: - Landscape fades and rises into view. - Petals drift
+slowly on varied paths. - Cards enter with staggered fade/slide. -
+Pointer movement tilts the scene subtly, capped at a few degrees. - CTA
+hover: slight lift and soft shadow. - On mobile, simplify the 3D scene
+and reduce particle count.
+4.3 Trust / value strip
+Show five short values: - Feel Better - Connect - Do Good - Earn
+Rewards - Grow Your Garden
+
+Use compact icon-and-label cards, not oversized marketing claims.
+4.4 How it works
+Four clear steps: 1. Check in --- choose how you feel, or skip. 2.
+Find your space --- see supportive content or choose to talk. 3.
+Do a good deed --- encourage, listen, or share something helpful. 4.
+Watch kindness grow --- earn eligible points and grow your garden.
+4.5 Feature showcase
+Use large editorial cards with asymmetric layout: - Mood Space - The
+Good Feed - Talk to Someone - Good Deeds - Good Points - My Garden
+
+Each card has: - A short benefit-led heading. - One or two lines of
+explanation. - A distinct illustration or 3D object. - A "Explore
+feature" link to the corresponding demo.
+4.6 Closing CTA
+Headline: "A little kindness changes everything." CTA: "Step into
+KINORA" Background: warm gradient from ivory to pale botanical green
+with one 3D flower or petal motif.
+4.7 Footer
+- Brand lockup and short mission.
+- Product links.
+- Safety and community guidelines.
+- Privacy, terms, accessibility.
+- Social links as placeholders until real destinations exist.
+- Copyright line.
+5. Interactive product demo
+The /experience route should feel like a real product, not just
+screenshots.
+Desktop layout
+- Left sidebar, 240--260px wide.
+- Main content area with max width around 1440px.
+- Optional right rail for Good Points, recent activity, and suggested
+  actions.
+- Header with search, notifications, and demo profile.
+- Responsive collapse to icon rail or drawer.
+Mobile layout
+- Bottom navigation: Home, Community, Create, Rewards, Garden.
+- Keep the main action reachable with one thumb.
+- Use full-screen sheets for mood check-in and chat.
+- Do not shrink desktop dashboard into a tiny layout; redesign for
+  mobile.
+Demo dashboard
+Top greeting: - "Good evening." - "You're not alone here."
+
+Mood check-in: - "How are you feeling today?" - Options: Sad, Angry,
+Confused, Stressed, Lonely, Happy, Hopeful, Not sure. - Include "Skip
+for now". - After selection, update the demo feed with a relevant
+content category. - Explain that this is a user-selected mood, not an
+automated diagnosis.
+
+Feed: - Uplifting stories, kind notes, small achievements, healthy
+communication tips, and light humour. - Content categories:
+Encouragement, Friendship, Growth, Calm, Everyday Good. - Actions: Like,
+Save, Share, "This helped". - Do not include a public dislike counter or
+outrage bait. - Include a "Show me something different" control.
+
+Right rail: - Good Points balance. - Recent good deeds. - "Someone could
+use a kind word" prompt. - Link to My Garden.
+6. Mood Space
+Design a calm, low-pressure mood check-in.
+Screen structure
+- Heading: "What's going on inside?"
+- Subheading: "Choose what feels closest. You can skip this."
+- Large selectable mood tiles with icon, label, and selected state.
+- Optional intensity slider, clearly optional.
+- Optional prompt: "Would you like something to read, someone to
+  listen, or a quiet moment?"
+- Choices: Read something, Talk to someone, Take a pause, Not sure.
+Interaction rules
+- Never force a mood selection.
+- Never diagnose or label the user.
+- Allow changing or clearing a selection.
+- Explain why a recommendation is shown: "Because you chose
+  'stressed'."
+- Provide a clear route to crisis and emergency resources where
+  appropriate.
+- Do not promise that the app can replace professional care.
+7. The Good Feed
+Create a feed that feels curated, breathable, and not addictive.
+Content card
+- Small category label.
+- Main quote or short story.
+- Optional image or illustration.
+- Anonymous author label such as "A KINORA member".
+- Actions: Appreciate, Save, Share, "This helped".
+- Report action available in overflow menu.
+Recommendation logic for the demo
+Use transparent, deterministic mock rules: - Sad / lonely → gentle
+encouragement, belonging, supportive stories. - Angry → pause
+techniques, respectful communication, perspective-taking. - Stressed →
+calming exercises, small next steps, light content. - Confused →
+reflective prompts and "you don't need to decide now" content. - Happy /
+hopeful → opportunities to encourage others and celebrate progress. - No
+mood selected → balanced mix.
+
+Do not trap users in one emotional category. Include variety and a
+"reset my feed" action.
+8. Anonymous Community
+Community discovery
+Show conversation rooms or topic cards: - "A place to vent safely" -
+"Friendship and connection" - "Moving forward" - "Small wins" - "Someone
+to listen"
+Conversation UI
+- Anonymous display names generated for demo purposes.
+- No profile photo requirement.
+- Clear "Listener" and "Sharing" modes.
+- Conversation starters such as "Would you like me to listen, or help
+  think through it?"
+- Reactions limited to supportive options.
+- Report, block, leave, and mute controls easy to find.
+- No public follower counts or popularity leaderboard.
+Safety rules
+- Content moderation for threats, harassment, hate, sexual
+  exploitation, doxxing, self-harm encouragement, and abusive
+  language.
+- Rate limits and spam controls.
+- Human review and appeals for production.
+- Never promise perfect moderation.
+- Do not expose private identity or personal contact details.
+- Do not encourage users to share phone numbers, addresses, passwords,
+  or financial details.
+- Show a clear notice that community members are peers, not
+  necessarily trained professionals.
+- If someone appears to be in immediate danger, show
+  region-appropriate emergency/crisis support guidance. Do not make
+  the app the sole source of help.
+For the front-end showcase, implement a simulated chat with a clear
+"Demo conversation --- no messages are sent" label.
+9. Good Deeds and Good Points
+Good Deeds
+A good deed is a small, constructive action: - Send a thoughtful
+message. - Listen without judgement. - Share a helpful resource. -
+Celebrate someone's progress. - Publish an encouraging note. - Complete
+a community kindness challenge.
+Points
+Working label: GP --- Good Points.
+
+For the prototype, use illustrative sample values only. Example: -
+Encouraging note accepted by moderation: +5 GP. - Completed kindness
+challenge: +10 GP. - Helpful community contribution confirmed through
+safe signals: +15 GP.
+
+These values are placeholders and must be tuned after abuse testing.
+Reward integrity
+- Never award points solely because someone gives a five-star review.
+- No pay-to-comfort or pressure to continue a conversation.
+- Add daily/weekly earning limits.
+- Detect reciprocal rating rings and suspicious activity.
+- Allow reporting and reversal of fraudulent points.
+- Keep reward rules visible.
+- Do not let rewards determine a person's worth or community status.
+- Use partner voucher redemption only after real partner agreements
+  and fulfilment integration exist.
+Rewards screen
+- Current balance.
+- Reward cards with point cost.
+- Filters: All, Food, Learning, Lifestyle, Digital.
+- "Redeem" opens a confirmation dialog.
+- Demo mode must state that redemption is simulated.
+10. My Garden --- signature 3D feature
+This is the signature interactive feature and should be visually
+memorable.
+Concept
+Every eligible good deed adds growth to a personal 3D garden. The garden
+is a metaphor for kindness, not a public score of human worth.
+Scene
+- Small floating island with soft terrain.
+- A central tree or flower.
+- Smaller flowers appear as milestones are reached.
+- Tiny butterflies or drifting petals, used sparingly.
+- Warm sky gradient, soft clouds, distant hills.
+- Daylight setting by default; optional sunrise / sunset theme.
+Interaction
+- Drag to orbit around the garden.
+- Scroll/pinch to zoom within limits.
+- Tap a plant to show the deed milestone it represents.
+- Toggle between "My Garden" and "Community Garden" demo views.
+- A reset camera button.
+- A small progress panel: "Your kindness is growing."
+- Garden growth updates when demo Good Deeds are completed.
+Accessibility and performance
+- Provide a 2D garden fallback.
+- Keyboard controls and descriptive labels.
+- Respect reduced-motion settings.
+- Cap device pixel ratio and particle count.
+- Lazy-load the 3D scene.
+- Pause animation when off-screen.
+- Avoid making the garden a competitive leaderboard.
+11. 3D art and motion system
+Visual direction
+Premium editorial minimalism combined with colourful, playful 3D
+botanical objects. Think soft sculptural forms, not toy-store clutter.
+3D assets
+Create or source original assets: - Four-petal KINORA flower mascot. -
+Rounded flowers in coral, marigold, lilac, and botanical green. -
+Floating translucent cards. - Small rolling landscape. - Garden island
+and plants. - Decorative seeds, leaves, and petals.
+
+Use original geometry or properly licensed assets. Do not copy another
+app's mascot or brand identity.
+Motion principles
+- Calm and purposeful.
+- Typical transition: 180--350ms.
+- Hero object movement: slow and subtle.
+- Hover: 2--4px lift, slight scale.
+- Avoid constant motion in reading areas.
+- Use prefers-reduced-motion to disable parallax, particle drift,
+  and nonessential transitions.
+Suggested libraries
+- Three.js for 3D rendering.
+- React Three Fiber for React integration.
+- Drei for useful 3D helpers.
+- Framer Motion (or Motion for React) for UI transitions.
+- CSS gradients and transforms for lightweight decorative movement.
+Do not use 3D for every card. The 3D hero and Kindness Garden should be
+the main visual moments; the rest of the UI should stay fast and
+readable.
+12. Technical implementation recommendation
+Important IDE note
+Android Studio is primarily an Android development IDE, but it can be
+used to edit a web project. For a browser-first interactive 3D website,
+use a standard web project. If the long-term goal includes an Android
+app, build the web experience as a responsive product showcase first,
+then create a native Android app or a suitable WebView wrapper
+separately.
+Recommended stack
+- Vite
+- React
+- TypeScript
+- Tailwind CSS
+- React Router
+- Three.js
+- React Three Fiber
+- Drei
+- Motion for React
+- Lucide React icons
+- Zod for validating forms and demo data
+Suggested folder structure
+kinora/
+  public/
+    models/
+    textures/
+    images/
+    fonts/
+  src/
+    app/
+      App.tsx
+      router.tsx
+    components/
+      navigation/
+      buttons/
+      cards/
+      dialogs/
+      forms/
+      feedback/
+    features/
+      mood/
+      feed/
+      community/
+      good-deeds/
+      rewards/
+      garden/
+    scenes/
+      HeroScene.tsx
+      GardenScene.tsx
+      FlowerMascot.tsx
+      FloatingPetals.tsx
+    data/
+      demoFeed.ts
+      demoCommunity.ts
+      demoRewards.ts
+      demoDeeds.ts
+    hooks/
+    lib/
+    styles/
+      tokens.css
+      globals.css
+    types/
+    main.tsx
+  index.html
+  package.json
+  tailwind.config.ts
+  tsconfig.json
+  vite.config.ts
+  README.md
+Component architecture
+Build reusable components: - BrandLogo - SiteHeader - MobileNav -
+HeroSection - HeroScene - FeatureCard - MoodSelector -
+FeedCard - CommunityRoomCard - AnonymousChatPanel -
+GoodDeedCard - PointsBalance - RewardCard - GardenScene -
+GardenMilestone - SafetyNotice - ReportDialog - DemoModeBanner
+State management
+For the first demo, React state and context are sufficient. Persist only
+non-sensitive demo preferences locally if required. Do not store real
+mood histories or private conversations in local storage for a
+production build.
+Backend boundary
+The showcase can use mock data. Production needs: - Authentication and
+anonymous identity/session design. - Secure database and access
+control. - Real-time messaging service. - Content moderation pipeline. -
+Abuse reporting and human review. - Reward ledger and fraud detection. -
+Voucher partner integration. - Privacy, deletion, retention, and consent
+workflows.
+
+Never put secret API keys in frontend code.
+13. Responsive behaviour
+Desktop: 1200px and above
+- Full navigation.
+- Wide hero with 3D scene.
+- Dashboard sidebar and optional right rail.
+- Multi-column feature cards.
+Tablet: 768--1199px
+- Condensed navigation.
+- Two-column layouts where possible.
+- Reduce 3D detail and decorative particles.
+- Hide or move the right rail below main content.
+Mobile: below 768px
+- Compact header and bottom navigation in the product demo.
+- Single-column content.
+- Full-width cards.
+- Simplified 3D scene.
+- Large touch targets (minimum 44×44 CSS px).
+- No horizontal overflow.
+- Avoid hover-only interactions.
+14. Accessibility, privacy, and quality requirements
+- Target WCAG 2.2 AA.
+- Semantic HTML and correct heading hierarchy.
+- Keyboard-operable menus, dialogs, tabs, and 3D alternatives.
+- Visible focus indicators.
+- Alt text for meaningful images.
+- Text contrast checked against actual backgrounds.
+- Reduced-motion support.
+- Captions or transcripts for any future video/audio.
+- Clear privacy explanations and consent.
+- No hidden emotion detection.
+- No public exposure of private conversations.
+- User-controlled deletion and reporting in production.
+- Avoid manipulative streaks, infinite-scroll pressure, and
+  guilt-based notifications.
+15. Demo interactions that must work
+The first showcase is not complete unless these interactions function:
+1. Navigation links move to the correct route or section.
+2. Explore CTA opens the interactive experience.
+3. Mood tiles can be selected, cleared, and skipped.
+4. Selecting a mood changes the demo feed category.
+5. Feed cards can be liked and saved.
+6. "Show me something different" changes the visible demo content.
+7. Community room cards open the simulated chat.
+8. Chat input accepts text and shows a local demo reply or a clear
+   no-send state.
+9. Report and block controls open functional confirmation UI.
+10. Good Deed cards can be completed in demo mode.
+11. Completing a demo deed updates the GP balance.
+12. Rewards can be filtered and a simulated redemption confirmation
+    shown.
+13. Garden growth updates when a deed is completed.
+14. Garden camera can orbit, zoom, and reset.
+15. Mobile navigation works.
+16. All dialogs can be closed by keyboard and visible controls.
+17. Reduced-motion mode removes nonessential animation.
+18. Every demo-only feature is labelled as simulated.
+16. Content examples
+Use short, original sample content.
+
+Feed quote:
+"Some days, making it through the day is already a meaningful step."
+
+Kindness prompt:
+"Send someone a message that asks how they're doing --- and give them
+room to answer honestly."
+
+Community prompt:
+"Would you like someone to listen, or would you prefer help thinking
+through it?"
+
+Garden message:
+"Every small act adds something to your garden."
+
+Good Deed:
+"Leave a thoughtful note for someone who might need encouragement."
+
+Safety notice:
+"KINORA community members are peers, not necessarily professionals. If
+you're in immediate danger, contact local emergency services or a
+trusted person."
+17. Build phases
+Phase 1 --- Visual foundation
+- Create logo, tokens, typography, buttons, cards, and navigation.
+- Build responsive landing page.
+- Add 3D hero scene and reduced-motion fallback.
+Phase 2 --- Product demo
+- Build dashboard, mood check-in, feed, community, Good Deeds,
+  rewards, and Garden screens.
+- Wire all demo interactions.
+- Add simulated-data labels.
+Phase 3 --- 3D polish
+- Optimise flower mascot, floating petals, and garden scene.
+- Add interaction states and camera controls.
+- Add loading and fallback states.
+Phase 4 --- Quality
+- Test desktop, tablet, and mobile.
+- Check accessibility and contrast.
+- Test keyboard navigation and reduced motion.
+- Optimise performance and loading.
+- Remove broken links and placeholder buttons.
+Phase 5 --- Production planning
+- Define backend architecture.
+- Complete threat modelling and privacy review.
+- Implement moderation, reporting, and reward integrity before opening
+  real community access.
+18. Acceptance criteria
+The website is ready to show off when: - It has a coherent KINORA
+identity across every route. - The landing page feels premium,
+colourful, and recognisable. - The hero contains a polished, performant
+3D scene. - The product demo is navigable and interactive. - Mood, feed,
+community, deeds, rewards, and garden flows work with demo data. - The
+garden has meaningful 3D interaction and a 2D fallback. - Mobile and
+desktop layouts are intentionally designed. - Motion respects
+reduced-motion preferences. - Demo functionality is never misrepresented
+as a live service. - No visible control is inert. - There are no major
+accessibility, overflow, or console errors.
+MASTER BUILD PROMPT FOR THE CODING ASSISTANT
+Build KINORA, a responsive, browser-first, interactive 3D product
+showcase and working front-end prototype, using the complete
+specification above.
+
+Use Vite + React + TypeScript + Tailwind CSS, React Router, Three.js,
+React Three Fiber, Drei, Motion for React, and Lucide React. Create a
+premium editorial-minimal visual language with a lively pastel palette:
+Forest Ink #263F39, Botanical Green #8CC9A7, Marigold #FAC65E,
+Coral #F28F83, Lilac #B9A9E8, Sky Blue #9BCBE8, and Ivory
+#FAF7EF.
+
+The brand is KINORA. The tagline is "Make room for good." The hero
+headline is "A kinder internet. A brighter you."
+
+Build the complete website, not just a static mockup. Include the
+landing page, interactive experience dashboard, Mood Space, Good Feed,
+anonymous Community demo, Good Deeds, Good Points rewards, and the 3D
+Kindness Garden. Make all navigation and demo interactions work. Use
+mock data and clearly label simulated messaging, points, and voucher
+redemption.
+
+The hero must include a polished, lightweight 3D botanical landscape
+with a custom four-petal mascot, flowers, soft hills, subtle floating
+petals, and floating product-benefit cards. The Kindness Garden must
+support orbit, zoom, camera reset, clickable growth milestones, and a 2D
+fallback. Keep the rest of the interface readable and avoid unnecessary
+3D.
+
+Implement responsive desktop, tablet, and mobile layouts; keyboard
+accessibility; visible focus states; reduced-motion support; semantic
+HTML; and WCAG 2.2 AA-oriented contrast. Use reusable components and
+clean TypeScript. Do not leave dead buttons, fake links, or unlabelled
+placeholders. Do not invent a backend or claim that real users are
+connected.
+
+First inspect the existing project and preserve its working setup if one
+exists. Then implement in small, verifiable stages. Start the
+development server, resolve build and TypeScript errors, test every
+route and key interaction, and provide a concise README with setup and
+run commands. Do not stop after creating a plan or a screenshot: deliver
+the working project.

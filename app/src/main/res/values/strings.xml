@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">KINORA</string>
+    <string name="tagline">Make room for good.</string>
+    <string name="campaign_line">A kinder internet. A brighter you.</string>
+    <string name="demo_mode_banner">Interactive preview — all chats, points, and redemptions are simulated locally.</string>
+    <string name="safety_peer_notice">KINORA community members are peers, not necessarily professionals. If you\'re in immediate danger, contact local emergency services or a trusted person.</string>
+    <string name="logo_content_description">KINORA four-petal emblem</string>
+    <string name="hero_image_description">Serene floating botanical landscape with rolling green hills, pastel flowers, and the four-petal KINORA mascot at sunrise</string>
+    <string name="closing_blossom_description">Sculptural four-petal botanical flower resting over pale sage and ivory mist</string>
+    <string name="feed_calm_image_description">Morning light filtering through rounded leaves beside a sky-blue teacup and marigold bud</string>
+    <string name="community_circle_image_description">Four pastel cushions arranged around a warm glowing marigold lantern in a calm meadow</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_community">Community</string>
+    <string name="nav_deeds">Deeds</string>
+    <string name="nav_garden">Garden</string>
+    <string name="nav_about">About</string>
+    <string name="cta_explore_kinora">Explore KINORA</string>
+    <string name="cta_see_how_it_works">See how it works</string>
+    <string name="cta_step_into_kinora">Step into KINORA</string>
+</resources>

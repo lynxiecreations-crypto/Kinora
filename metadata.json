@@ -1,0 +1,6 @@
+{
+  "name": "KINORA",
+  "description": "Make room for good. An emotionally safe kindness and anonymous support community showcase with mood space, curated good feed, simulated peer rooms, good deeds, rewards, and an interactive kindness garden.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
